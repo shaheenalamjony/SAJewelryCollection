@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SA Jewelry Collection | Premium Jewelry</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #b08d57;
+      --dark: #1f1f1f;
+      --light: #fffaf3;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      scroll-behavior: smooth;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      padding: 18px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 30px;
+      font-size: 14px;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      left: 0;
+      bottom: -6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after { width: 100%; }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(255,250,243,0.88), rgba(255,250,243,0.88)), url('https://images.unsplash.com/photo-1606760227091-3dd870d97f1b');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 36px;
+      border-radius: 40px;
+      background: var(--gold);
+      color: white;
+      font-weight: 500;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #9a7743;
+      transform: translateY(-2px);
+    }
+
+    section { padding: 100px 10%; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title span {
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* About */
+    .about p {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    /* Products */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+      transition: 0.4s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .product-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    /* Why */
+    .why {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      text-align: center;
+    }
+
+    .why div {
+      padding: 30px 20px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+      font-weight: 500;
+    }
+
+    /* Contact */
+    .contact { text-align: center; }
+
+    footer {
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      padding: 15px 26px;
+      border-radius: 50px;
+      font-weight: 500;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 38px; }
+      header { padding: 15px 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SA Jewelry Collection</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Collection</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Timeless Beauty in Every Detail</h1>
+    <p>Luxury Bangles, Rings & Earrings</p>
+    <a href="#products" class="btn">Explore Collection</a>
+    <a href="https://wa.me/8801XXXXXXXXX" class="btn">Order via WhatsApp</a>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="section-title">
+    <h2>Our Story</h2>
+    <span>Elegance • Tradition • Luxury</span>
+  </div>
+  <p>
+    SA Jewelry Collection represents refined craftsmanship and timeless elegance.
+    From graceful Churi to elegant Rings and Kaner Dul, every piece is designed to
+    enhance your beauty and celebrate tradition with a modern touch.
+  </p>
+</section>
+
+<section id="products">
+  <div class="section-title">
+    <h2>Signature Collection</h2>
+    <span>Handpicked Designs</span>
+  </div>
+  <div class="products">
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1585386959984-a41552262f87" alt="Churi">
+      <h3>Churi (Bangles)</h3>
+      <a href="https://wa.me/8801XXXXXXXXX" class="btn">Order Now</a>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e" alt="Ring">
+      <h3>Luxury Rings</h3>
+      <a href="https://wa.me/8801XXXXXXXXX" class="btn">Order Now</a>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1617038220244-4a9e68b6c6f1" alt="Earrings">
+      <h3>Kaner Dul (Earrings)</h3>
+      <a href="https://wa.me/8801XXXXXXXXX" class="btn">Order Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div>Premium Materials</div>
+  <div>Elegant Craftsmanship</div>
+  <div>Trusted by Customers</div>
+  <div>Nationwide Delivery</div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-title">
+    <h2>Order & Contact</h2>
+    <span>Fast • Easy • Secure</span>
+  </div>
+  <p>Message us on WhatsApp or Facebook to place your order.</p>
+  <a href="https://wa.me/8801XXXXXXXXX" class="btn">WhatsApp Now</a>
+</section>
+
+<footer>
+  © 2026 SA Jewelry Collection · Crafted with Elegance
+</footer>
+
+<a href="https://wa.me/8801XXXXXXXXX" class="whatsapp">WhatsApp</a>
+
+</body>
+</html>
